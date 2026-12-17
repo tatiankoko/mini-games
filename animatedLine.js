@@ -24,10 +24,6 @@ if (gameTitleList && animatedLine) {
         }
     });
 
-    // восстанавливаем порядок названий с макета
-    gameTitleStrings.sort((a, b) => b.localeCompare(a));
-    gameTitleStrings.unshift(gameTitleStrings.pop());
-
     // добавление элементов с названием игры на анимированную полосу
     for (let i = 0; i < gameTitleStrings.length; i++) {
         const newEl = document.createElement('p');

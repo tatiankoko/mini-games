@@ -215,7 +215,6 @@ button {
   position: relative;
   display: flex;
   align-items: flex-start;
-  justify-items: flex-start;
   flex-wrap: wrap;
   column-gap: 2rem;
   max-width: 1200px;
@@ -307,7 +306,6 @@ button {
   display: flex;
   flex-wrap: wrap;
   align-items: flex-start;
-  justify-items: flex-start;
   gap: 2rem;
   margin-top: 72px;
 }

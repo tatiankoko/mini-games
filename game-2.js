@@ -10,9 +10,6 @@ const arithmeticOperations = {
     '/': (a, b) => a / b
 };
 
-/* Правильный результат выполнения задачи */
-let result;
-
 let randomInt = (max) => {
     return Math.floor(Math.random() * max);
 }
@@ -36,8 +33,8 @@ let randomDivisibleNumber = (divisor, max) => {
 
 /**
  * Генератор арифметической задачи.<br>
- * Сохраняет результат решения задачи в {@link result}.<br>
- * Возвращает арифметическую операцию в формате строки
+ * Возвращает арифметическую операцию в формате строки и правильный результат ее решения
+ * @returns {{task: string, answer: number}} задача и правильный ответ
  */
 let generateTask = () => {
     let operation = randomInt(4);
@@ -65,9 +62,12 @@ let generateTask = () => {
         operation = '/';
     }
 
-    result = arithmeticOperations[operation](a, b);
+    const answer = arithmeticOperations[operation](a, b);
 
-    return `${a} ${operation} ${b} `;
+    return {
+        task: `${a} ${operation} ${b} `,
+        answer
+    };
 }
 
 /**
@@ -79,16 +79,16 @@ let game2 = () => {
     let userResult = undefined;
 
     while (userResult !== null) {
-        let operation = generateTask();
+        let { task, answer } = generateTask();
 
-        userResult = prompt(`${introGame2}\n\n${text}\n\n${operation} = `);
+        userResult = prompt(`${introGame2}\n\n${text}\n\n${task} = `);
 
         if (userResult !== ''
             && !isNaN(Number(userResult))
-            && Number(userResult) === result) {
-            text = `${operation} = ${userResult}  Верно!`;
+            && Number(userResult) === answer) {
+            text = `${task} = ${userResult}  Верно!`;
         } else {
-            text = `${operation} = ${userResult}  Не верно :(\nПравильный ответ ${result}`;
+            text = `${task} = ${userResult}  Не верно :(\nПравильный ответ ${answer}`;
         }
     }
 }

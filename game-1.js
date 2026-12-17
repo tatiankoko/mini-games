@@ -28,6 +28,7 @@ let insertNumber = (text) => {
 
     while (userNumber != null &&
         (isNaN(Number(userNumber))
+            || !Number.isInteger(Number(userNumber))
             || Number(userNumber) < minLimit
             || Number(userNumber) > maxLimit)) {
         userNumber = prompt(`${introGame1}\n\nТы ввел некорректное число ${userNumber}\n\nВведи целое число от ${minLimit} до ${maxLimit}:`);

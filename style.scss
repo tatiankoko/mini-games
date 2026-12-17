@@ -248,7 +248,6 @@ button {
         position: relative;
         display: flex;
         align-items: flex-start;
-        justify-items: flex-start;
         flex-wrap: wrap;
         column-gap: $gap;
 
@@ -362,7 +361,6 @@ button {
         display: flex;
         flex-wrap: wrap;
         align-items: flex-start;
-        justify-items: flex-start;
         gap: $gap;
 
         margin-top: 72px;
