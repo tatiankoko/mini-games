@@ -91,8 +91,14 @@ button {
 
 .top {
     background-color: $color-background;
-    padding-top: 196px;
+    padding-top: clamp(96px, 19vh, 196px);
     position: relative;
+
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    height: 100svh;
+    max-height: 808px;
 
     &__image-group {
         right: 0;
@@ -149,13 +155,16 @@ button {
     justify-content: flex-start;
     gap: 24px;
 
-    margin-bottom: 156px;
+    flex-shrink: 0;
+    margin-bottom: auto;
+    padding-bottom: 40px;
 }
 
 .animated-line {
     position: relative;
     z-index: 1;
 
+    flex-shrink: 0;
     overflow: hidden;
 
     background-color: $color-line;

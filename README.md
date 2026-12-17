@@ -13,6 +13,9 @@ HTML5, CSS3 (Flexbox, Grid), SCSS;
 JavaScript;
 Git и GitHub для контроля версий.
 
+## Деплой
+Сайт размещён на GitHub Pages: https://tatiankoko.github.io/mini-games/
+
 ## Общее описание всех игр
 **Угадай число**<br>
 Описание: Пользователь пытается угадать случайное число от одного до ста.
